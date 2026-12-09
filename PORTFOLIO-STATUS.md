@@ -6,4 +6,4 @@
 - Phase 5: [CI passed](https://github.com/PrinceDayo/professional-engineering-portfolio/actions/runs/48431101557).
 - Phase 6: [public profile published](https://github.com/PrinceDayo).
 - Phase 7: [GitHub Pages deployment succeeded](https://github.com/PrinceDayo/my-github-porfolio.github.io/actions/runs/48431809398); independent browser testing pending.
-- Phase 8: release review underway; private engineering repository retained pending individual publication permissions and confidentiality audit.
+- Phase 8: curated public release published and [redeployment passed](https://github.com/PrinceDayo/my-github-porfolio.github.io/actions/runs/48432405953). Historical materials remain private; independent browser testing and individual publication rights remain outstanding.
