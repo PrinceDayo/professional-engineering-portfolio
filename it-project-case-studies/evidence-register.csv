@@ -1,3 +1,6 @@
 Project,Artifact,VerificationStatus,PublicationPermission
-Migration,Acceptance record,Pending,Pending
-Endpoint management,Pilot evidence,Pending,Pending
+Migration,Acceptance record,Owner reports review complete; artifact not independently inspected,Not individually confirmed
+Endpoint management,Pilot evidence,Owner reports review complete; artifact not independently inspected,Not individually confirmed
+Exchange Hybrid,Migration and delegate validation records,Owner reports review complete; artifact not independently inspected,Not individually confirmed
+Teams Phone,Routing and acceptance records,Owner reports review complete; artifact not independently inspected,Not individually confirmed
+Power Automate SLA,Workflow and run records,Owner reports review complete; artifact not independently inspected,Not individually confirmed
