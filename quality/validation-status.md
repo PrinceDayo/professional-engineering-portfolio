@@ -1,5 +1,5 @@
 # Validation status
 
-The previous workflow at commit `669bf1ad2c933afee869a627d826b69e09fe2679` passed, including Python and Pester jobs. [Run evidence](https://github.com/PrinceDayo/professional-engineering-portfolio/actions/runs/48429333837).
+Configured automated checks passed in [latest verified CI run](https://github.com/PrinceDayo/professional-engineering-portfolio/actions/runs/48431101557). The earlier Terraform formatting failure was corrected. These checks do not establish production deployment readiness.
 
-Expanded workflow adds PowerShell parsing, Bicep compilation and Terraform formatting, initialization and validation. Results are pending until the new commit runs. No cloud deployment is performed. Syntax checks and unit tests do not establish production readiness.
+[Website deployment](https://github.com/PrinceDayo/my-github-porfolio.github.io/actions/runs/48431809398) completed successfully. Independent browser and accessibility checks remain pending.
