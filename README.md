@@ -26,3 +26,12 @@ Microsoft 365, Azure, Cloud Engineering, Cybersecurity, Automation and Enterpris
 
 ## Portfolio status
 Initial documentation and demonstration materials. Newly authored examples are not represented as historical client deliverables. Project outcomes and production readiness require verification. Keep confidential material out of version control.
+
+## Featured deliverables
+
+- [Engineering reference library](phase-3-index.md)
+- [Azure infrastructure examples](azure-cloud-engineering/iac/README.md)
+- [Project case studies](it-project-case-studies/README.md)
+- [Quality checks](quality/README.md)
+- [Website draft](website/README.md)
+- [Release readiness](release-readiness.md)
