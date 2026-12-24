@@ -35,3 +35,9 @@ Initial documentation and demonstration materials. Newly authored examples are n
 - [Quality checks](quality/README.md)
 - [Website draft](website/README.md)
 - [Release readiness](release-readiness.md)
+
+## GitHub Actions & CI/CD Engineering
+
+Implemented automated delivery workflows using GitHub Actions, YAML configurations, Git branching strategies and pull request processes to support consistent infrastructure and application deployments.
+
+[Practical CI/CD demonstration](https://github.com/PrinceDayo/portfolio/tree/main/examples/cicd-engineering) — original lab with automated tests, Terraform validation, artifact packaging and disposable local deployment.
